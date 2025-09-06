@@ -95,8 +95,8 @@ print("=" * 50)
 session = requests.Session()
 
 # Données de test pour Paris
-nom_commune = "PARIS"
-code_insee = "75056"  # Code INSEE de Paris
+nom_commune = "antony"
+code_insee = "92002"  # Code INSEE de Paris
 
 nom_slug = slugify(nom_commune)
 url = f"https://www.ville-ideale.fr/{nom_slug}_{code_insee}"
